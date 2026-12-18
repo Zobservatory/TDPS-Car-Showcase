@@ -3,7 +3,8 @@
 **Embedded systems · STM32 · Sensor integration**  
 智能小车项目展示 ｜ 双控制器分工、循迹调试与离线验证
 
-A five-person university team built a vehicle that follows a marked course and reacts to obstacles. My work covered hardware and software integration, debugging and track tests. The team completed the course task in under two minutes.
+部分赛道设计的有问题导致必须加个计数器来做特解，想要做通解的可以把counter和部分buffer删了再把PID调回对称状态。
+Some track designs have issues that necessitate the addition of a counter to find a particular solution; if you wish to find a general solution, you can remove the counter and some buffers, then reset the PID to its symmetric state.
 
 ## Why a car can steer the wrong way
 
@@ -48,6 +49,5 @@ An offset of zero can also mean every sensor is active. A controller must distin
 | Main board rebuild | 14,328 bytes of code, 0 errors, 0 warnings |
 | Secondary board rebuild | 10,844 bytes of code, 0 errors, 0 warnings |
 
-The firmware builds used ARM Compiler 5.06 update 5 for STM32F103C8. The team track result predates those rebuilds. They were compiled and linked without a new track trial.
+The firmware builds used ARM Compiler 5.06 update 5 for STM32F103C8. 
 
-This showcase contains an independently written example and aggregate results. Team firmware, wiring files, vendor libraries and recordings are excluded.
